@@ -1,1 +1,2 @@
-﻿*.exe
+# Ficheiros que nao vao para o GitHub
+*.exe
